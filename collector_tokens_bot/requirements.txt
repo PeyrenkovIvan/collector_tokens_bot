@@ -1,0 +1,5 @@
+aiogram==3.13.1
+ccxt==4.4.39
+uvloop==0.20.0; sys_platform != "win32"
+tenacity==9.0.0
+aiohttp==3.10.10
